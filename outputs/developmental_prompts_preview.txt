@@ -1,0 +1,121 @@
+=== Embryo_NeuralCrest | Perturbation: SOX2 (ARC_H1_train) ===
+Examine how the single-cell sample, captured in 'Source:', responds transcriptionally to the perturbation under the stated experimental conditions. You are given the dataset-wide average prediction in 'Mean Global prediction:' and you need to predict the residual from that mean to the true final expression.
+
+Gene knockdown: SOX2
+SOX2 functional NANOG
+SOX2 functional POU5F1
+SOX2 functional KLF4
+SOX2 functional CTNNB1
+SOX2 functional SALL4
+SOX2 functional LIN28A
+SOX2 functional PAX6
+SOX2 functional POU2F1
+SOX2 functional HDAC1
+SOX2 functional PRDM14
+SOX2 functional CDK1
+SOX2 functional MYC
+SOX2 functional KPNA4
+SOX2 functional FGF2
+SOX2 functional TP63
+SOX2 functional SMAD3
+SOX2 functional H3C12
+SOX2 functional H3C13
+SOX2 functional MECP2
+SOX2 functional OTX2
+NANOG functional POU5F1
+NANOG functional KLF4
+NANOG functional CTNNB1
+NANOG functional SALL4
+NANOG functional LIN28A
+NANOG functional PAX6
+NANOG functional HDAC1
+NANOG functional PRDM14
+NANOG functional MYC
+NANOG functional FGF2
+NANOG functional SMAD3
+NANOG functional H3C12
+NANOG functional H3C13
+NANOG functional OTX2
+POU5F1 funct
+... [truncated total length=14692 chars]
+
+=== Embryo_NeuralCrest | Perturbation: DOT1L (ARC_H1_val) ===
+Examine how the single-cell sample, captured in 'Source:', responds transcriptionally to the perturbation under the stated experimental conditions. You are given the dataset-wide average prediction in 'Mean Global prediction:' and you need to predict the residual from that mean to the true final expression.
+
+Gene knockdown: DOT1L
+DOT1L functional MLLT10
+DOT1L functional MLLT3
+DOT1L functional H3C13
+DOT1L functional H3C12
+DOT1L functional MLLT1
+DOT1L functional H4C6
+DOT1L functional MLLT6
+DOT1L functional H3C14
+DOT1L functional H2BC12
+DOT1L functional H2BC11
+DOT1L functional H3C6
+DOT1L functional H3C3
+DOT1L functional RPS27A
+DOT1L functional UBC
+DOT1L functional AFF1
+DOT1L functional UBB
+DOT1L functional UBA52
+DOT1L functional H4C11
+DOT1L functional H4C2
+DOT1L functional H4C3
+MLLT10 functional MLLT3
+MLLT10 functional MLLT1
+MLLT10 functional MLLT6
+MLLT10 functional AFF1
+MLLT3 functional H3C13
+MLLT3 functional H3C12
+MLLT3 functional MLLT1
+MLLT3 functional H4C6
+MLLT3 functional MLLT6
+MLLT3 functional H3C14
+MLLT3 functional H3C6
+MLLT3 functional H3C3
+MLLT3 functional AFF1
+MLLT3 functional
+... [truncated total length=16079 chars]
+
+=== Embryo_SchwannPrecursor | Perturbation: SOX2 (ARC_H1_train) ===
+Examine how the single-cell sample, captured in 'Source:', responds transcriptionally to the perturbation under the stated experimental conditions. You are given the dataset-wide average prediction in 'Mean Global prediction:' and you need to predict the residual from that mean to the true final expression.
+
+Gene knockdown: SOX2
+SOX2 functional NANOG
+SOX2 functional POU5F1
+SOX2 functional KLF4
+SOX2 functional CTNNB1
+SOX2 functional SALL4
+SOX2 functional LIN28A
+SOX2 functional PAX6
+SOX2 functional POU2F1
+SOX2 functional HDAC1
+SOX2 functional PRDM14
+SOX2 functional CDK1
+SOX2 functional MYC
+SOX2 functional KPNA4
+SOX2 functional FGF2
+SOX2 functional TP63
+SOX2 functional SMAD3
+SOX2 functional H3C12
+SOX2 functional H3C13
+SOX2 functional MECP2
+SOX2 functional OTX2
+NANOG functional POU5F1
+NANOG functional KLF4
+NANOG functional CTNNB1
+NANOG functional SALL4
+NANOG functional LIN28A
+NANOG functional PAX6
+NANOG functional HDAC1
+NANOG functional PRDM14
+NANOG functional MYC
+NANOG functional FGF2
+NANOG functional SMAD3
+NANOG functional H3C12
+NANOG functional H3C13
+NANOG functional OTX2
+POU5F1 funct
+... [truncated total length=14717 chars]
